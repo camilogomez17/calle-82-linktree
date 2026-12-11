@@ -1,26 +1,44 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  color-scheme: light;
+  --ink: #201d19;
+  --paper: #faf7f0;
+  --gold: #765219;
+  --rule: #d9cbb4;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1rem/1.5 system-ui, sans-serif;
 }
+
+.directory {
+  width: min(100% - 2rem, 47rem);
+  margin-inline: auto;
+  padding-block: clamp(2rem, 10vh, 6rem) 3rem;
+}
+
+.heading { text-align: center; margin-bottom: clamp(1.5rem, 5vw, 3rem); }
+h1 { font: 400 clamp(3.25rem, 11vw, 7rem)/1 Georgia, serif; letter-spacing: -.065em; }
+.heading p { margin-top: .65rem; color: var(--gold); }
+
+.businesses { display: grid; gap: .75rem; }
+.business {
+  display: grid;
+  grid-template-columns: clamp(4rem, 19vw, 8.75rem) minmax(0, 1fr) auto;
+  align-items: center;
+  gap: clamp(.65rem, 3vw, 1.5rem);
+  padding: .65rem;
+  border: 1px solid var(--rule);
+  background: #fff;
+}
+.business:hover { border-color: var(--gold); background: #fffcf5; }
+.business:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+
+.business img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+.business-copy { display: grid; gap: .22rem; }
+.business-name { font: 400 clamp(1rem, 3.4vw, 1.75rem)/1.15 Georgia, serif; }
+.business-description { color: #5d5346; font-size: clamp(.75rem, 2.3vw, .9rem); }
+.arrow { color: var(--gold); font-size: 1.25rem; margin-right: .35rem; }
