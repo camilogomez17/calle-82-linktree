@@ -42,3 +42,11 @@ h1 { font: 400 clamp(3.25rem, 11vw, 7rem)/1 Georgia, serif; letter-spacing: -.06
 .business-name { font: 400 clamp(1rem, 3.4vw, 1.75rem)/1.15 Georgia, serif; }
 .business-description { color: #5d5346; font-size: clamp(.75rem, 2.3vw, .9rem); }
 .arrow { color: var(--gold); font-size: 1.25rem; margin-right: .35rem; }
+
+.directory { width: min(100% - 2rem, 75rem); }
+.businesses { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1.25rem; }
+.businesses li { display: flex; }
+.business { display: flex; flex-direction: column; align-items: stretch; width: 100%; padding: 0; gap: 0; }
+.business-copy { padding: 1.2rem; flex: 1; }
+.business-action { color: var(--gold); font-weight: 650; margin-top: .8rem; font-size: .9rem; }
+@media(max-width: 700px) { .businesses { grid-template-columns: 1fr; } .business { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); align-items: center; } .business-copy { padding: .8rem; } }
