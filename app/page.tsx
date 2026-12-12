@@ -1,3 +1,4 @@
+import {pageMetadata} from "./data/seo";
 import Filmstrip from "./components/Filmstrip";
 import ShareDirectory from "./components/ShareDirectory";
 import FAQ from "./components/FAQ";
@@ -12,3 +13,5 @@ export default function Home() {
     <UtilityRail label="Accesos directos" groups={[{label:"Negocios",icon:"↗",items:businesses.map(b=>({label:b.name,value:"Visitar sitio web",href:b.url}))}]}/><BusinessDirectory businesses={businesses}/>
   <FAQ title="Preguntas frecuentes" items={[{question:"¿Cómo contacto con un negocio?",answer:"Visita su sitio web para consultar sus servicios y opciones de contacto."},{question:"¿Dónde encuentro información sobre los servicios?",answer:"Cada negocio publica su información en su propio sitio web."}]}/></div></main>;
 }
+
+export const metadata=pageMetadata("/","Calle 82","Directorio de negocios Calle 82.");

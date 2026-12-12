@@ -1,3 +1,4 @@
+import {siteMetadata} from "./data/seo";
 import {SiteHeader,SiteFooter} from "./components/SiteChrome";
 import type { Metadata } from "next";
 import "./globals.css";
@@ -5,6 +6,7 @@ import "./site-chrome.css";
 import "./responsive.css";
 
 export const metadata: Metadata = {
+  ...siteMetadata,
   title: "Calle 82 | Directorio",
   description: "Visita los sitios oficiales de Hotel BlueThree Chancay, Calle 82 Nails & Beauty Spa y Golden Tree.",
 };
