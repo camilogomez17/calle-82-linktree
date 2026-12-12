@@ -9,8 +9,12 @@ export const business = {
       "label": "Inicio"
     },
     {
-      "href": "/#negocios",
+      "href": "/negocios",
       "label": "Negocios"
+    },
+    {
+      "href": "/preguntas-frecuentes",
+      "label": "Preguntas frecuentes"
     },
     {
       "href": "/contacto",
@@ -18,11 +22,11 @@ export const business = {
     }
   ],
   "action": {
-    "href": "/#negocios",
+    "href": "/negocios",
     "label": "Ver negocios"
   },
   "subtitle": {
-    "href": "/#negocios",
+    "href": "/negocios",
     "label": "Directorio de negocios"
   },
   "directoryUrl": "https://calle-82-linktree.vercel.app/",
