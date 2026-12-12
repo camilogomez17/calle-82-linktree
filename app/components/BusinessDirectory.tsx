@@ -1,0 +1,4 @@
+"use client";
+import {useState} from "react";
+import BusinessCard,{type BusinessCardProps} from "./BusinessCard";
+export default function BusinessDirectory({businesses}:{businesses:BusinessCardProps[]}){const [query,setQuery]=useState("");const normalized=(s:string)=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();const results=businesses.filter(b=>normalized(b.name+" "+b.description).includes(normalized(query.trim())));return <section id="negocios" aria-label="Negocios"><label className="directory-search">Buscar un negocio<input type="search" value={query} onChange={e=>setQuery(e.target.value)} placeholder="Nombre o servicio"/></label><p className="directory-count" aria-live="polite">{results.length} negocios</p><ul className="businesses">{results.map(b=><li key={b.url}><BusinessCard {...b}/></li>)}</ul>{!results.length&&<p>No se encontraron negocios.</p>}</section>;}
