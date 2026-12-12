@@ -11,6 +11,10 @@ export const business = {
     {
       "href": "/#negocios",
       "label": "Negocios"
+    },
+    {
+      "href": "/contacto",
+      "label": "Contacto y ubicaciones"
     }
   ],
   "action": {
