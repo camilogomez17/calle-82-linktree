@@ -9,6 +9,6 @@ import { businesses } from "./data/businesses";
 export default function Home() {
   return <main className="hotel-home"><Filmstrip photos={businesses.map(b=>({src:b.thumbnail,alt:b.name,title:b.name}))}/><div className="directory section-wrap">
     <StructuredData data={{"@type":"ItemList",itemListElement:businesses.map((b,i)=>({"@type":"ListItem",position:i+1,name:b.name,url:b.url}))}}/><header className="heading"><h1>Calle 82</h1><p>Directorio de negocios</p><p>Descubre nuestros negocios y visita sus sitios oficiales.</p><ShareDirectory/></header>
-    <UtilityRail label="Accesos directos" links={businesses.map(b=>({href:b.url,label:b.name}))}/><BusinessDirectory businesses={businesses}/>
+    <UtilityRail label="Accesos directos" groups={[{label:"Negocios",icon:"↗",items:businesses.map(b=>({label:b.name,value:"Visitar sitio web",href:b.url}))}]}/><BusinessDirectory businesses={businesses}/>
   <FAQ title="Preguntas frecuentes" items={[{question:"¿Cómo contacto con un negocio?",answer:"Visita su sitio web para consultar sus servicios y opciones de contacto."},{question:"¿Dónde encuentro información sobre los servicios?",answer:"Cada negocio publica su información en su propio sitio web."}]}/></div></main>;
 }
