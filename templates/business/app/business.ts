@@ -3,6 +3,8 @@ export const business = {
   description: "Describe your business here.",
   locale: "en",
   phone: "",
+  photos: [] as {src:string;alt:string;title:string}[],
+  faq: [] as {question:string;answer:string}[],
   address: "",
   services: [{title:"Service name",description:"Describe your service."}],
 };
