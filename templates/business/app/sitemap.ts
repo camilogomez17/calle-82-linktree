@@ -1,1 +1,1 @@
-import type {MetadataRoute} from "next";import {siteUrl} from "./business";export default function sitemap():MetadataRoute.Sitemap{return [{url:new URL("/",siteUrl).href}]}
+import type {MetadataRoute} from "next";import {siteUrl,business} from "./business";export default function sitemap():MetadataRoute.Sitemap{return ["/",...(business.policies.length?["/policies"]:[])].map(path=>({url:new URL(path,siteUrl).href}))}
