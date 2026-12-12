@@ -65,3 +65,5 @@ h1 { font: 400 clamp(3.25rem, 11vw, 7rem)/1 Georgia, serif; letter-spacing: -.06
 .faq-item{border-top:1px solid var(--line,var(--rule));padding:.7rem 0}.faq-item button{display:flex;align-items:center;justify-content:space-between;gap:1rem;text-align:left;width:100%;padding:.4rem 0;font-weight:600;cursor:pointer}.faq-item button span{font-size:1.3rem;color:var(--gold)}.faq-item p{padding-bottom:.5rem}
 
 .directory-search{display:grid;gap:.4rem;max-width:28rem;font-weight:600;margin:1.5rem 0 .5rem}.directory-search input{padding:.8rem;border:1px solid var(--rule);background:white;width:100%;font-weight:400}.directory-count{font-size:.85rem;color:var(--gold);margin-bottom:1rem}
+
+.share-directory{margin-top:1.2rem}.share-directory button{border:1px solid var(--gold);color:var(--gold);padding:.65rem 1rem;cursor:pointer}.share-directory p{font-size:.85rem}
