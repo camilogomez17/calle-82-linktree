@@ -123,3 +123,43 @@ main :is(a,button):focus-visible{outline:2px solid currentColor;outline-offset:3
 @media(max-width:767px){.businesses{grid-template-columns:minmax(0,1fr)}.businesses .business{display:grid;grid-template-columns:minmax(0, .85fr) minmax(0,1.15fr);align-items:stretch}.businesses .business img{height:100%;aspect-ratio:auto;min-height:140px;object-fit:cover}.businesses .business-copy{padding:14px}.site-footer .footer-split,.site-footer .footer-split .footer-main{grid-template-columns:minmax(0,1fr);gap:20px}.site-header .header-inner{min-height:64px}.hotel-search-widget{padding:12px 16px}.directory .filmstrip-thumbnails{padding-inline:0}}
 @media(max-width:360px){.businesses .business{display:flex}.businesses .business img{height:auto;aspect-ratio:4/3}}
 @media(prefers-reduced-motion:reduce){.businesses .business{transition:none}}
+
+/* Content rhythm: separate copy, controls and links without affecting inline prose. */
+main.content-section{padding-block:clamp(28px,5vw,64px)}
+main.content-section>h1,.business-contact>h1{font-size:clamp(2rem,5vw,3.5rem);margin-bottom:clamp(20px,3vw,32px)}
+main :is(.content-section,.business-contact section) h2 + p{margin-top:12px}
+main :is(.content-section,.business-contact section) p + p{margin-top:12px}
+.directory #consultas .page-actions>div{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.directory #consultas .page-actions>div p{margin:0}
+.directory #consultas .page-actions>div a{margin-top:auto;padding:10px 0;line-height:1.5;overflow-wrap:anywhere;max-width:100%}
+.directory #consultas .page-actions{margin-top:24px}
+.directory .heading .share-directory{margin-top:24px}
+.share-directory p:empty{display:none}
+.share-directory p:not(:empty){margin-top:12px}
+.directory-search{gap:10px}
+.directory-count{margin-block:10px 20px}
+.businesses .business-action{padding-top:16px}
+.hotel-utility-inner>div{flex:1;min-width:0}
+.directory .utility-contact{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.directory .utility-contact>div{display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:12px;min-width:0}
+.directory .utility-contact a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:3px}
+.business-contact section{display:grid;gap:16px;min-width:0}
+.business-contact section h2,.business-contact section p{margin:0}
+.business-contact .hotel-location-wide{margin:4px 0 0}
+.location-directions{display:flex;flex-wrap:wrap;gap:12px;padding-block:16px}
+.location-directions a,.business-contact li a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
+.business-contact li{margin:0}
+.business-contact ul{display:grid;gap:8px}
+main.content-section .category-tabs{display:flex;flex-wrap:wrap;gap:12px;margin-block:20px 28px}
+main.content-section .category-tabs button{border:1px solid var(--rule);border-radius:6px;padding:10px 16px;min-height:44px;background:#fff}
+main.content-section .category-tabs button[aria-pressed=true]{background:var(--gold);color:#fff;border-color:var(--gold)}
+.shared-faq .faq-item{padding-block:12px}
+.shared-faq .faq-item button{min-height:44px;gap:16px}
+.shared-faq .faq-item p{margin-top:12px;padding-bottom:8px}
+.site-footer .footer-help h2{margin-bottom:16px}
+.site-footer .footer-help>a{display:inline-flex;align-items:center;min-height:44px}
+.site-footer .footer-column{gap:12px}
+.site-footer .footer-column a{display:inline-flex;align-items:center;min-height:44px}
+.hotel-search-identity .hotel-search-name{margin-bottom:12px}
+.hotel-search-identity>a{display:inline-block;line-height:1.6}
+@media(max-width:767px){.directory .utility-contact{grid-template-columns:minmax(0,1fr);gap:8px}.directory .utility-contact>div{align-items:center;padding:12px 8px}.directory #consultas .page-actions{grid-template-columns:minmax(0,1fr)!important}.directory #consultas .page-actions>div{padding:16px}.business-contact{gap:24px}main.content-section .category-tabs{flex-wrap:wrap;overflow:visible}.site-footer .footer-column{gap:6px}}
