@@ -8,7 +8,7 @@ import "./responsive.css";
 export const metadata: Metadata = {
   ...siteMetadata,
   title: "Calle 82 | Directorio",
-  description: "Visita los sitios oficiales de Hotel BlueThree Chancay, Calle 82 Nails & Beauty Spa y Golden Tree.",
+  description: "Visita los sitios oficiales de Hotel BlueThree Chancay, Calle 82 Nails & Beauty Spa y Golden Tree Jewelry.",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
