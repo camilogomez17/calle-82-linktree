@@ -88,3 +88,38 @@ main p{line-height:1.65}
 .site-footer .footer-help h2,.site-footer .footer-column h3{color:inherit}
 main :is(a,button):focus-visible{outline:2px solid currentColor;outline-offset:3px}
 @media(max-width:767px){.business-contact .contact-actions .button{flex:1 1 140px}.section-heading h2{font-size:clamp(24px,6vw,32px)}.hotel-overview-split .filmstrip-intro,.hotel-overview-split>.services-section{padding-block:var(--section-space)}}
+
+/* Calle 82 directory: final responsive layer. */
+:root{--paper:#faf7f0;--gold:#765219;--line:#d9cbb4}
+.directory.section-wrap{width:100%;max-width:1200px;padding:clamp(24px,5vw,64px) clamp(16px,4vw,48px);margin:auto}
+.directory .heading{margin:0 auto clamp(24px,4vw,48px);max-width:640px}
+.directory .directory-eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:.75rem;font-weight:600;margin-bottom:16px}
+.directory .heading h1{font-size:clamp(3.5rem,9vw,6.5rem);letter-spacing:-.045em}
+.directory .heading p:not(.directory-eyebrow){color:#625747}
+.directory .filmstrip-frame{border-radius:16px}
+.directory .filmstrip-arrow{color:var(--gold)}
+.directory .filmstrip-thumbnails{grid-template-columns:repeat(3,minmax(0,1fr));max-width:600px}
+.directory .hotel-utility-rail,.directory .hotel-utility-mobile{background:transparent;border-color:var(--rule);margin-block:24px}
+.directory .utility-contact{flex-wrap:wrap;gap:16px}
+.directory-search{max-width:100%;margin-top:28px}
+.directory-search input{border-radius:8px;min-height:48px;font-size:16px}
+.businesses{list-style:none;padding:0;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,24px)}
+.businesses li{min-width:0}
+.businesses .business{display:flex;flex-direction:column;align-items:stretch;border-radius:12px;overflow:hidden;box-shadow:0 4px 16px #7652190a;transition:box-shadow .2s,border-color .2s}
+.businesses .business img{aspect-ratio:4/3;width:100%;height:auto}
+.businesses .business-copy{display:flex;flex-direction:column;gap:8px;padding:clamp(14px,2vw,24px)}
+.businesses .business-name{font-size:clamp(1.2rem,2vw,1.65rem);overflow-wrap:break-word}
+.businesses .business-description{font-size:.9rem}
+.businesses .business-action{margin-top:auto;padding-top:12px}
+.share-directory button{border-radius:6px;min-height:44px;background:#fff}
+.directory #consultas{margin-top:clamp(32px,6vw,72px);padding:clamp(16px,3vw,32px);border:1px solid var(--rule);border-radius:12px;background:#fff}
+.directory #consultas h2{font-family:Georgia,serif;font-weight:400;font-size:clamp(1.5rem,3vw,2rem)}
+.directory #consultas .page-actions{margin-top:20px}
+.directory #consultas .page-actions>div{min-width:0;padding:16px;border:1px solid var(--rule);border-radius:8px}
+.directory #consultas h3{font-weight:600}
+.directory #consultas a{display:inline-flex;align-items:center;min-height:44px;color:var(--gold);text-decoration:underline;font-size:.9rem}
+.site-footer .footer-legal{color:#625747}
+.site-header .hotel-search-name,.hotel-search-identity a{color:var(--gold)}
+@media(max-width:767px){.businesses{grid-template-columns:minmax(0,1fr)}.businesses .business{display:grid;grid-template-columns:minmax(0, .85fr) minmax(0,1.15fr);align-items:stretch}.businesses .business img{height:100%;aspect-ratio:auto;min-height:140px;object-fit:cover}.businesses .business-copy{padding:14px}.site-footer .footer-split,.site-footer .footer-split .footer-main{grid-template-columns:minmax(0,1fr);gap:20px}.site-header .header-inner{min-height:64px}.hotel-search-widget{padding:12px 16px}.directory .filmstrip-thumbnails{padding-inline:0}}
+@media(max-width:360px){.businesses .business{display:flex}.businesses .business img{height:auto;aspect-ratio:4/3}}
+@media(prefers-reduced-motion:reduce){.businesses .business{transition:none}}
