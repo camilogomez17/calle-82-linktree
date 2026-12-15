@@ -12,7 +12,7 @@ export const businesses = [
     thumbnail: "/thumbnails/calle-82-nails.webp",
   },
   {
-    name: "Golden Tree",
+    name: "Golden Tree Jewelry",
     description: "Compra de oro, plata y diamantes",
     url: "https://golden-tree-one.vercel.app/",
     thumbnail: "/thumbnails/golden-tree.webp",
