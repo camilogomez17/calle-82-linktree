@@ -11,7 +11,7 @@ export const places:MapPlace[]=[
     "listing": "https://www.google.com/maps/place/Calle+82+Beauty+%26+Nails+Spa+Roosevelt/@40.7475995,-73.8836159,17z/data=!4m2!3m1!1s0x89c25fc25aa75451:0xb7e5edeac9706dcd"
   },
   {
-    "name": "Golden Tree",
+    "name": "Golden Tree Jewelry",
     "position": [
       40.7476089,
       -73.883526

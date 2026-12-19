@@ -163,3 +163,12 @@ main.content-section .category-tabs button[aria-pressed=true]{background:var(--g
 .hotel-search-identity .hotel-search-name{margin-bottom:12px}
 .hotel-search-identity>a{display:inline-block;line-height:1.6}
 @media(max-width:767px){.directory .utility-contact{grid-template-columns:minmax(0,1fr);gap:8px}.directory .utility-contact>div{align-items:center;padding:12px 8px}.directory #consultas .page-actions{grid-template-columns:minmax(0,1fr)!important}.directory #consultas .page-actions>div{padding:16px}.business-contact{gap:24px}main.content-section .category-tabs{flex-wrap:wrap;overflow:visible}.site-footer .footer-column{gap:6px}}
+
+/* Keyboard navigation: visible only when requested. */
+.skip-link{position:fixed;top:12px;left:12px;z-index:2000;padding:12px 16px;border:2px solid currentColor;background:var(--paper);color:var(--business-accent);font-weight:600;transform:translateY(calc(-100% - 24px))}
+.skip-link:focus{transform:none}
+#main-content:focus{outline:none}
+
+.directory-empty{display:grid;justify-items:start;gap:12px;padding:20px;border:1px solid var(--rule);border-radius:8px}
+.directory-empty button{min-height:44px;padding:10px 16px;border:1px solid var(--gold);border-radius:6px;color:var(--gold);background:white}
+.share-fallback{width:100%;max-width:420px;margin-top:12px;padding:10px;border:1px solid var(--rule);border-radius:6px;background:white;font-size:16px}
