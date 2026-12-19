@@ -117,7 +117,10 @@ main :is(a,button):focus-visible{outline:2px solid currentColor;outline-offset:3
 .directory #consultas .page-actions{margin-top:20px}
 .directory #consultas .page-actions>div{min-width:0;padding:16px;border:1px solid var(--rule);border-radius:8px}
 .directory #consultas h3{font-weight:600}
-.directory #consultas a{display:inline-flex;align-items:center;min-height:44px;color:var(--gold);text-decoration:underline;font-size:.9rem}
+/* Filled contact buttons, consistent with the directory palette. */
+.directory #consultas .page-actions>div a.button{display:inline-flex;align-items:center;justify-content:center;width:100%;max-width:100%;min-height:48px;margin-top:auto;padding:10px 14px;border:1px solid var(--gold);border-radius:6px;background:var(--gold);color:#fff;font-size:.9rem;font-weight:600;line-height:1.4;text-align:center;text-decoration:none;overflow-wrap:anywhere}
+.directory #consultas .page-actions>div a.button:hover{background:#593c12;border-color:#593c12;color:#fff;text-decoration:none}
+.directory #consultas .page-actions>div a.button:focus-visible{outline:2px solid var(--gold);outline-offset:3px;text-decoration:none}
 .site-footer .footer-legal{color:#625747}
 .site-header .hotel-search-name,.hotel-search-identity a{color:var(--gold)}
 @media(max-width:767px){.businesses{grid-template-columns:minmax(0,1fr)}.businesses .business{display:grid;grid-template-columns:minmax(0, .85fr) minmax(0,1.15fr);align-items:stretch}.businesses .business img{height:100%;aspect-ratio:auto;min-height:140px;object-fit:cover}.businesses .business-copy{padding:14px}.site-footer .footer-split,.site-footer .footer-split .footer-main{grid-template-columns:minmax(0,1fr);gap:20px}.site-header .header-inner{min-height:64px}.hotel-search-widget{padding:12px 16px}.directory .filmstrip-thumbnails{padding-inline:0}}
@@ -131,7 +134,6 @@ main :is(.content-section,.business-contact section) h2 + p{margin-top:12px}
 main :is(.content-section,.business-contact section) p + p{margin-top:12px}
 .directory #consultas .page-actions>div{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
 .directory #consultas .page-actions>div p{margin:0}
-.directory #consultas .page-actions>div a{margin-top:auto;padding:10px 0;line-height:1.5;overflow-wrap:anywhere;max-width:100%}
 .directory #consultas .page-actions{margin-top:24px}
 .directory .heading .share-directory{margin-top:24px}
 .share-directory p:empty{display:none}

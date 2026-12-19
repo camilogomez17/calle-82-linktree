@@ -15,7 +15,7 @@ export const businesses = [
   {
     name: "Golden Tree Jewelry",
     description: "Compra de oro, plata y diamantes",
-    url: "https://golden-tree-one.vercel.app/",
+    url: "https://golden-tree-jewelry.vercel.app/",
     thumbnail: "/thumbnails/golden-tree.webp",
   },
 ];
